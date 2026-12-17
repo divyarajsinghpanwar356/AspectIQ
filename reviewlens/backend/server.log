@@ -1,0 +1,609 @@
+2026-12-05 12:46:58,683 [INFO] reviewlens.runner: Starting ReviewLens permanent server on port(s): 8000, 5173
+2026-12-05 12:46:59,736 [INFO] uvicorn.error: Started server process [28592]
+2026-12-05 12:46:59,736 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-05 12:46:59,736 [INFO] uvicorn.error: Started server process [28592]
+2026-12-05 12:46:59,736 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-05 12:46:59,757 [INFO] uvicorn.error: Application startup complete.
+2026-12-05 12:46:59,757 [INFO] uvicorn.error: Application startup complete.
+2026-12-05 12:46:59,757 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-05 12:46:59,757 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-05 12:47:45,937 [INFO] uvicorn.access: 127.0.0.1:55664 - "GET /api/health HTTP/1.1" 200
+2026-12-05 12:47:45,937 [INFO] uvicorn.access: 127.0.0.1:55665 - "GET /api/health HTTP/1.1" 200
+2026-12-05 12:47:46,006 [INFO] uvicorn.access: 127.0.0.1:55666 - "GET /api/products HTTP/1.1" 200
+2026-12-05 12:47:46,106 [INFO] uvicorn.access: 127.0.0.1:55667 - "GET / HTTP/1.1" 200
+2026-12-05 12:47:46,143 [INFO] uvicorn.access: 127.0.0.1:55668 - "GET /upload HTTP/1.1" 200
+2026-12-05 12:47:46,150 [INFO] uvicorn.access: 127.0.0.1:55669 - "GET /api/does-not-exist HTTP/1.1" 404
+2026-12-05 12:47:46,156 [INFO] uvicorn.access: 127.0.0.1:55670 - "GET /assets/index-CcpZTqCH.js HTTP/1.1" 200
+2026-12-05 12:47:46,175 [INFO] uvicorn.access: 127.0.0.1:55671 - "GET /api/health HTTP/1.1" 200
+2026-12-05 12:47:46,196 [INFO] uvicorn.access: 127.0.0.1:55672 - "GET /api/products HTTP/1.1" 200
+2026-12-05 12:47:46,203 [INFO] uvicorn.access: 127.0.0.1:55673 - "GET / HTTP/1.1" 200
+2026-12-05 12:47:46,208 [INFO] uvicorn.access: 127.0.0.1:55674 - "GET /upload HTTP/1.1" 200
+2026-12-05 12:47:46,217 [INFO] uvicorn.access: 127.0.0.1:55675 - "GET /api/does-not-exist HTTP/1.1" 404
+2026-12-05 12:47:46,223 [INFO] uvicorn.access: 127.0.0.1:55676 - "GET /assets/index-CcpZTqCH.js HTTP/1.1" 200
+2026-12-05 12:48:03,986 [INFO] uvicorn.access: 127.0.0.1:55680 - "POST /api/products/1/image-review HTTP/1.1" 201
+2026-12-05 12:49:07,364 [INFO] uvicorn.access: 127.0.0.1:65122 - "GET /api/health HTTP/1.1" 200
+2026-12-05 12:49:07,496 [INFO] uvicorn.access: 127.0.0.1:57380 - "GET / HTTP/1.1" 200
+2026-12-05 12:49:07,545 [INFO] uvicorn.access: 127.0.0.1:57380 - "GET /assets/index-CcpZTqCH.js HTTP/1.1" 200
+2026-12-05 12:49:07,547 [INFO] uvicorn.access: 127.0.0.1:64740 - "GET /assets/index-DqdSrU3u.css HTTP/1.1" 200
+2026-12-05 12:49:07,676 [INFO] uvicorn.access: 127.0.0.1:54313 - "GET /api/health HTTP/1.1" 200
+2026-12-05 12:49:07,682 [INFO] uvicorn.access: 127.0.0.1:57380 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-05 12:49:07,686 [INFO] uvicorn.access: 127.0.0.1:64740 - "GET /api/products HTTP/1.1" 200
+2026-12-05 12:51:44,818 [INFO] uvicorn.access: 127.0.0.1:58523 - "GET /api/health HTTP/1.1" 200
+2026-12-05 12:51:45,156 [INFO] uvicorn.access: 127.0.0.1:54781 - "GET /api/health HTTP/1.1" 200
+2026-12-05 12:51:45,166 [INFO] uvicorn.access: 127.0.0.1:60605 - "GET /api/products HTTP/1.1" 200
+2026-12-05 12:52:07,279 [INFO] uvicorn.access: 127.0.0.1:50644 - "POST /api/products HTTP/1.1" 201
+2026-12-05 12:52:15,016 [INFO] uvicorn.access: 127.0.0.1:49725 - "GET /api/products/4/insights HTTP/1.1" 200
+2026-12-05 12:52:18,406 [INFO] uvicorn.access: 127.0.0.1:49725 - "GET /api/products HTTP/1.1" 200
+2026-12-05 12:52:18,469 [INFO] uvicorn.access: 127.0.0.1:49725 - "GET /api/products/4/analysis/status HTTP/1.1" 200
+2026-12-05 12:52:21,966 [INFO] uvicorn.access: 127.0.0.1:49725 - "GET /api/products HTTP/1.1" 200
+2026-12-05 12:52:26,029 [INFO] uvicorn.access: 127.0.0.1:49725 - "GET /api/products HTTP/1.1" 200
+2026-12-05 12:52:26,055 [INFO] uvicorn.access: 127.0.0.1:49725 - "GET /api/products/4/analysis/status HTTP/1.1" 200
+2026-12-05 12:52:48,717 [INFO] uvicorn.access: 127.0.0.1:63512 - "POST /api/products/4/image-review HTTP/1.1" 201
+2026-12-05 12:52:59,426 [INFO] uvicorn.access: 127.0.0.1:54731 - "GET /api/products/4/insights HTTP/1.1" 200
+2026-12-05 12:53:07,325 [INFO] uvicorn.access: 127.0.0.1:53940 - "GET /api/products HTTP/1.1" 200
+2026-12-05 12:53:17,486 [INFO] uvicorn.access: 127.0.0.1:61497 - "GET /api/products/4/insights HTTP/1.1" 200
+2026-12-05 12:53:20,151 [INFO] uvicorn.access: 127.0.0.1:61497 - "GET /api/products HTTP/1.1" 200
+2026-12-05 12:53:20,291 [INFO] uvicorn.access: 127.0.0.1:61497 - "GET /api/compare?product_ids=1,2,3 HTTP/1.1" 200
+2026-12-05 12:53:23,596 [INFO] uvicorn.access: 127.0.0.1:61497 - "GET /api/compare?product_ids=1,2,3,4 HTTP/1.1" 200
+2026-12-05 12:53:26,359 [INFO] uvicorn.access: 127.0.0.1:61497 - "GET /api/compare?product_ids=2,3,4 HTTP/1.1" 200
+2026-12-05 12:53:27,266 [INFO] uvicorn.access: 127.0.0.1:61497 - "GET /api/compare?product_ids=3,4 HTTP/1.1" 200
+2026-12-05 12:53:29,422 [INFO] uvicorn.access: 127.0.0.1:61497 - "GET /api/compare?product_ids=4,3 HTTP/1.1" 200
+2026-12-05 12:53:38,312 [INFO] uvicorn.access: 127.0.0.1:51455 - "GET /api/evaluation/report HTTP/1.1" 200
+2026-12-05 12:53:50,710 [INFO] uvicorn.access: 127.0.0.1:52888 - "GET /api/products HTTP/1.1" 200
+2026-12-05 12:54:05,987 [INFO] uvicorn.access: 127.0.0.1:52487 - "GET /api/products/1/insights HTTP/1.1" 200
+2026-12-05 12:54:15,236 [INFO] uvicorn.access: 127.0.0.1:56447 - "GET /api/products HTTP/1.1" 200
+2026-12-05 12:54:29,891 [INFO] uvicorn.access: 127.0.0.1:55391 - "GET /api/products HTTP/1.1" 200
+2026-12-05 12:54:29,911 [INFO] uvicorn.access: 127.0.0.1:55391 - "GET /api/products/1/analysis/status HTTP/1.1" 200
+2026-12-05 12:54:33,134 [INFO] uvicorn.access: 127.0.0.1:55391 - "GET /api/products HTTP/1.1" 200
+2026-12-05 12:54:33,226 [INFO] uvicorn.access: 127.0.0.1:55391 - "GET /api/compare?product_ids=1,2,3 HTTP/1.1" 200
+2026-12-05 12:54:34,246 [INFO] uvicorn.access: 127.0.0.1:55391 - "GET /api/evaluation/report HTTP/1.1" 200
+2026-12-05 12:56:00,596 [INFO] uvicorn.access: 127.0.0.1:54052 - "GET /api/health HTTP/1.1" 200
+2026-12-05 12:56:01,080 [INFO] uvicorn.access: 127.0.0.1:56684 - "GET /api/health HTTP/1.1" 200
+2026-12-05 12:56:01,089 [INFO] uvicorn.access: 127.0.0.1:59313 - "GET /api/products HTTP/1.1" 200
+2026-12-05 13:10:33,150 [INFO] uvicorn.access: 127.0.0.1:51375 - "GET / HTTP/1.1" 200
+2026-12-05 13:10:33,196 [INFO] uvicorn.access: 127.0.0.1:51375 - "GET /assets/index-CcpZTqCH.js HTTP/1.1" 200
+2026-12-05 13:10:33,207 [INFO] uvicorn.access: 127.0.0.1:53220 - "GET /assets/index-DqdSrU3u.css HTTP/1.1" 200
+2026-12-05 13:10:33,435 [INFO] uvicorn.access: 127.0.0.1:65371 - "GET /api/health HTTP/1.1" 200
+2026-12-05 13:10:33,435 [INFO] uvicorn.access: 127.0.0.1:50453 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-05 13:10:33,450 [INFO] uvicorn.access: 127.0.0.1:52917 - "GET /api/products HTTP/1.1" 200
+2026-12-05 13:10:33,660 [INFO] uvicorn.access: 127.0.0.1:60160 - "GET /api/health HTTP/1.1" 200
+2026-12-05 13:10:33,683 [INFO] uvicorn.access: 127.0.0.1:63949 - "GET /api/products HTTP/1.1" 200
+2026-12-05 13:10:35,136 [INFO] uvicorn.access: 127.0.0.1:50319 - "GET /upload HTTP/1.1" 200
+2026-12-05 13:10:35,194 [INFO] uvicorn.access: 127.0.0.1:59806 - "GET /api/health HTTP/1.1" 200
+2026-12-05 13:10:35,210 [INFO] uvicorn.access: 127.0.0.1:50319 - "GET /api/products HTTP/1.1" 200
+2026-12-05 13:10:35,225 [INFO] uvicorn.access: 127.0.0.1:50319 - "GET /api/products/1/analysis/status HTTP/1.1" 200
+2026-12-05 13:10:37,634 [INFO] uvicorn.access: 127.0.0.1:64916 - "POST /api/products/1/image-review HTTP/1.1" 201
+2026-12-05 13:10:39,106 [INFO] uvicorn.access: 127.0.0.1:64916 - "GET /products/1 HTTP/1.1" 200
+2026-12-05 13:10:39,166 [INFO] uvicorn.access: 127.0.0.1:61253 - "GET /api/health HTTP/1.1" 200
+2026-12-05 13:10:39,199 [INFO] uvicorn.access: 127.0.0.1:64916 - "GET /api/products/1/insights HTTP/1.1" 200
+2026-12-05 13:10:41,815 [INFO] uvicorn.access: 127.0.0.1:64916 - "GET /api/products/1/aspects/Camera/reviews HTTP/1.1" 200
+2026-12-05 13:10:43,354 [INFO] uvicorn.access: 127.0.0.1:64916 - "GET /compare HTTP/1.1" 200
+2026-12-05 13:10:43,407 [INFO] uvicorn.access: 127.0.0.1:61253 - "GET /api/health HTTP/1.1" 200
+2026-12-05 13:10:43,427 [INFO] uvicorn.access: 127.0.0.1:64916 - "GET /api/products HTTP/1.1" 200
+2026-12-05 13:10:43,545 [INFO] uvicorn.access: 127.0.0.1:64916 - "GET /api/compare?product_ids=1,2,3 HTTP/1.1" 200
+2026-12-05 13:10:46,161 [INFO] uvicorn.access: 127.0.0.1:64916 - "GET /evaluation HTTP/1.1" 200
+2026-12-05 13:10:46,239 [INFO] uvicorn.access: 127.0.0.1:61253 - "GET /api/health HTTP/1.1" 200
+2026-12-05 13:10:46,244 [INFO] uvicorn.access: 127.0.0.1:64916 - "GET /api/evaluation/report HTTP/1.1" 200
+2026-12-05 13:10:48,273 [INFO] uvicorn.access: 127.0.0.1:64916 - "GET /about HTTP/1.1" 200
+2026-12-05 13:10:48,367 [INFO] uvicorn.access: 127.0.0.1:64916 - "GET /api/health HTTP/1.1" 200
+2026-12-05 13:10:50,080 [INFO] uvicorn.access: 127.0.0.1:64916 - "GET /docs HTTP/1.1" 200
+2026-12-05 13:10:52,269 [INFO] uvicorn.access: 127.0.0.1:64916 - "GET /openapi.json HTTP/1.1" 200
+2026-12-05 19:52:18,420 [INFO] reviewlens.runner: Starting ReviewLens permanent server on port(s): 8000, 5173
+2026-12-05 19:52:18,496 [INFO] uvicorn.error: Started server process [24812]
+2026-12-05 19:52:18,496 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-05 19:52:18,496 [INFO] uvicorn.error: Started server process [24812]
+2026-12-05 19:52:18,496 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-05 19:52:18,509 [INFO] uvicorn.error: Application startup complete.
+2026-12-05 19:52:18,509 [INFO] uvicorn.error: Application startup complete.
+2026-12-05 19:52:18,509 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-05 19:52:18,509 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-05 19:54:43,803 [INFO] uvicorn.access: 127.0.0.1:62220 - "GET /api/health HTTP/1.1" 200
+2026-12-05 19:54:43,930 [INFO] uvicorn.access: 127.0.0.1:61752 - "GET /api/products HTTP/1.1" 200
+2026-12-06 12:02:44,781 [INFO] uvicorn.access: 127.0.0.1:64766 - "GET /api/health HTTP/1.1" 200
+2026-12-06 12:02:45,003 [INFO] uvicorn.access: 127.0.0.1:55726 - "GET / HTTP/1.1" 200
+2026-12-06 12:02:45,019 [INFO] uvicorn.access: 127.0.0.1:55553 - "GET /assets/index-DqdSrU3u.css HTTP/1.1" 304
+2026-12-06 12:02:45,019 [INFO] uvicorn.access: 127.0.0.1:55726 - "GET /assets/index-CcpZTqCH.js HTTP/1.1" 304
+2026-12-06 12:02:45,098 [INFO] uvicorn.access: 127.0.0.1:55726 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-06 12:02:45,109 [INFO] uvicorn.access: 127.0.0.1:61470 - "GET /api/health HTTP/1.1" 200
+2026-12-06 12:02:45,112 [INFO] uvicorn.access: 127.0.0.1:55553 - "GET /api/products HTTP/1.1" 200
+2026-12-06 13:30:42,574 [INFO] reviewlens.runner: Starting ReviewLens permanent server on port(s): 8000, 5173
+2026-12-06 13:30:42,670 [INFO] uvicorn.error: Started server process [35900]
+2026-12-06 13:30:42,670 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-06 13:30:42,670 [INFO] uvicorn.error: Started server process [35900]
+2026-12-06 13:30:42,670 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-06 13:30:42,673 [INFO] uvicorn.error: Application startup complete.
+2026-12-06 13:30:42,673 [INFO] uvicorn.error: Application startup complete.
+2026-12-06 13:30:42,673 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-06 13:30:42,673 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-07 10:32:43,408 [INFO] reviewlens.runner: Starting ReviewLens permanent server on port(s): 8000, 5173
+2026-12-07 10:32:43,495 [INFO] uvicorn.error: Started server process [14960]
+2026-12-07 10:32:43,495 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-07 10:32:43,498 [INFO] uvicorn.error: Started server process [14960]
+2026-12-07 10:32:43,498 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-07 10:32:43,503 [INFO] uvicorn.error: Application startup complete.
+2026-12-07 10:32:43,503 [INFO] uvicorn.error: Application startup complete.
+2026-12-07 10:32:43,503 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-07 10:32:43,504 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-07 10:32:43,584 [INFO] uvicorn.access: 127.0.0.1:51389 - "GET /api/health HTTP/1.1" 200
+2026-12-07 10:32:43,852 [INFO] uvicorn.access: 127.0.0.1:51390 - "GET /api/health HTTP/1.1" 200
+2026-12-07 10:32:44,694 [INFO] uvicorn.access: 127.0.0.1:55822 - "GET / HTTP/1.1" 200
+2026-12-07 10:32:44,719 [INFO] uvicorn.access: 127.0.0.1:55611 - "GET /assets/index-DqdSrU3u.css HTTP/1.1" 304
+2026-12-07 10:32:44,722 [INFO] uvicorn.access: 127.0.0.1:55822 - "GET /assets/index-CcpZTqCH.js HTTP/1.1" 304
+2026-12-07 10:32:44,860 [INFO] uvicorn.access: 127.0.0.1:49671 - "GET /api/health HTTP/1.1" 200
+2026-12-07 10:32:44,873 [INFO] uvicorn.access: 127.0.0.1:55822 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-07 10:32:44,897 [INFO] uvicorn.access: 127.0.0.1:55611 - "GET /api/products HTTP/1.1" 200
+2026-12-07 10:32:45,027 [INFO] uvicorn.access: 127.0.0.1:55822 - "GET /api/health HTTP/1.1" 200
+2026-12-07 10:32:45,038 [INFO] uvicorn.access: 127.0.0.1:55611 - "GET /api/products HTTP/1.1" 200
+2026-12-07 10:32:49,899 [INFO] uvicorn.access: 127.0.0.1:56491 - "GET /api/products HTTP/1.1" 200
+2026-12-07 10:32:49,961 [INFO] uvicorn.access: 127.0.0.1:56491 - "GET /api/products/1/analysis/status HTTP/1.1" 200
+2026-12-07 10:32:51,958 [INFO] uvicorn.access: 127.0.0.1:56491 - "GET /api/products HTTP/1.1" 200
+2026-12-07 10:32:58,476 [INFO] reviewlens.runner: Port 8000 is already in use; skipping bind.
+2026-12-07 10:32:58,476 [INFO] reviewlens.runner: Port 5173 is already in use; skipping bind.
+2026-12-07 10:32:58,476 [INFO] reviewlens.runner: ReviewLens ports are already active. Exiting duplicate runner.
+2026-12-07 10:33:00,937 [INFO] uvicorn.access: 127.0.0.1:62177 - "GET /api/products HTTP/1.1" 200
+2026-12-07 10:33:00,952 [INFO] uvicorn.access: 127.0.0.1:62177 - "GET /api/products/1/analysis/status HTTP/1.1" 200
+2026-12-07 10:33:04,553 [INFO] uvicorn.access: 127.0.0.1:62177 - "GET /api/products HTTP/1.1" 200
+2026-12-07 10:33:06,209 [INFO] uvicorn.access: 127.0.0.1:62177 - "GET /api/products HTTP/1.1" 200
+2026-12-07 10:33:06,302 [INFO] uvicorn.access: 127.0.0.1:62177 - "GET /api/compare?product_ids=1,2,3 HTTP/1.1" 200
+2026-12-07 10:33:07,350 [INFO] uvicorn.access: 127.0.0.1:62177 - "GET /api/evaluation/report HTTP/1.1" 200
+2026-12-07 10:38:36,632 [INFO] uvicorn.access: 127.0.0.1:62182 - "GET /api/health HTTP/1.1" 200
+2026-12-07 10:38:36,855 [INFO] uvicorn.access: 127.0.0.1:65121 - "GET /api/health HTTP/1.1" 200
+2026-12-07 10:38:36,855 [INFO] uvicorn.access: 127.0.0.1:58902 - "GET /api/products HTTP/1.1" 200
+2026-12-07 10:38:52,315 [INFO] uvicorn.access: 127.0.0.1:60983 - "GET /api/products HTTP/1.1" 200
+2026-12-07 10:38:52,377 [INFO] uvicorn.access: 127.0.0.1:60983 - "GET /api/products/1/analysis/status HTTP/1.1" 200
+2026-12-07 10:38:56,889 [INFO] uvicorn.access: 127.0.0.1:60983 - "GET /api/products HTTP/1.1" 200
+2026-12-07 10:38:57,021 [INFO] uvicorn.access: 127.0.0.1:60983 - "GET /api/compare?product_ids=1,2,3 HTTP/1.1" 200
+2026-12-07 10:38:58,597 [INFO] uvicorn.access: 127.0.0.1:60983 - "GET /api/evaluation/report HTTP/1.1" 200
+2026-12-07 10:39:04,220 [INFO] uvicorn.access: 127.0.0.1:51134 - "GET /api/products HTTP/1.1" 200
+2026-12-07 10:39:06,819 [INFO] uvicorn.access: 127.0.0.1:51134 - "GET /api/products/4/insights HTTP/1.1" 200
+2026-12-07 10:41:53,743 [INFO] reviewlens.runner: Starting ReviewLens permanent server on port(s): 8000, 5173
+2026-12-07 10:41:53,839 [INFO] uvicorn.error: Started server process [2724]
+2026-12-07 10:41:53,839 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-07 10:41:53,839 [INFO] uvicorn.error: Started server process [19692]
+2026-12-07 10:41:53,839 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-07 10:41:53,839 [INFO] uvicorn.error: Started server process [2724]
+2026-12-07 10:41:53,839 [INFO] uvicorn.error: Started server process [19692]
+2026-12-07 10:41:53,839 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-07 10:41:53,839 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-07 10:41:53,839 [INFO] uvicorn.error: Application startup complete.
+2026-12-07 10:41:53,853 [INFO] uvicorn.error: Application startup complete.
+2026-12-07 10:41:53,853 [INFO] uvicorn.error: Application startup complete.
+2026-12-07 10:41:53,853 [INFO] uvicorn.error: Application startup complete.
+2026-12-07 10:41:53,853 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-07 10:41:53,853 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-07 10:41:53,853 [ERROR] uvicorn.error: [Errno 10048] error while attempting to bind on address ('127.0.0.1', 8000): [winerror 10048] only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-07 10:41:53,853 [INFO] uvicorn.error: Waiting for application shutdown.
+2026-12-07 10:41:53,853 [ERROR] uvicorn.error: [Errno 10048] error while attempting to bind on address ('127.0.0.1', 5173): [winerror 10048] only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-07 10:41:53,853 [INFO] uvicorn.error: Waiting for application shutdown.
+2026-12-07 10:41:53,853 [INFO] uvicorn.error: Application shutdown complete.
+2026-12-07 10:41:53,871 [ERROR] asyncio: Task exception was never retrieved
+future: <Task finished name='Task-1' coro=<serve_ports() done, defined at C:\Users\Raj\OneDrive\Desktop\minore project\reviewlens\backend\run_server.pyw:55> exception=SystemExit(3)>
+Traceback (most recent call last):
+  File "C:\Users\Raj\OneDrive\Desktop\minore project\reviewlens\backend\.venv\Lib\site-packages\uvicorn\server.py", line 182, in startup
+    server = await loop.create_server(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Raj\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\base_events.py", line 1584, in create_server
+    raise OSError(err.errno, msg) from None
+OSError: [Errno 10048] error while attempting to bind on address ('127.0.0.1', 8000): [winerror 10048] only one usage of each socket address (protocol/network address/port) is normally permitted
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Raj\OneDrive\Desktop\minore project\reviewlens\backend\run_server.pyw", line 84, in <module>
+    asyncio.run(serve_ports([8000, 5173]))
+  File "C:\Users\Raj\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\runners.py", line 194, in run
+    with Runner(debug=debug, loop_factory=loop_factory) as runner:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Raj\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\runners.py", line 62, in __exit__
+    self.close()
+  File "C:\Users\Raj\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\runners.py", line 70, in close
+    _cancel_all_tasks(loop)
+  File "C:\Users\Raj\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\runners.py", line 206, in _cancel_all_tasks
+    loop.run_until_complete(tasks.gather(*to_cancel, return_exceptions=True))
+  File "C:\Users\Raj\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\base_events.py", line 678, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Raj\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\windows_events.py", line 322, in run_forever
+    super().run_forever()
+  File "C:\Users\Raj\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\base_events.py", line 645, in run_forever
+    self._run_once()
+  File "C:\Users\Raj\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\base_events.py", line 1999, in _run_once
+    handle._run()
+  File "C:\Users\Raj\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Raj\OneDrive\Desktop\minore project\reviewlens\backend\run_server.pyw", line 79, in serve_ports
+    await asyncio.gather(*(s.serve() for s in servers))
+  File "C:\Users\Raj\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\Raj\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Raj\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\base_events.py", line 678, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Raj\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\windows_events.py", line 322, in run_forever
+    super().run_forever()
+  File "C:\Users\Raj\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\base_events.py", line 645, in run_forever
+    self._run_once()
+  File "C:\Users\Raj\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\base_events.py", line 1999, in _run_once
+    handle._run()
+  File "C:\Users\Raj\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Raj\OneDrive\Desktop\minore project\reviewlens\backend\.venv\Lib\site-packages\uvicorn\server.py", line 90, in serve
+    await self._serve(sockets)
+  File "C:\Users\Raj\OneDrive\Desktop\minore project\reviewlens\backend\.venv\Lib\site-packages\uvicorn\server.py", line 105, in _serve
+    await self.startup(sockets=sockets)
+  File "C:\Users\Raj\OneDrive\Desktop\minore project\reviewlens\backend\.venv\Lib\site-packages\uvicorn\server.py", line 192, in startup
+    sys.exit(STARTUP_FAILURE)
+SystemExit: 3
+2026-12-07 10:41:54,238 [INFO] uvicorn.access: 127.0.0.1:49701 - "GET /api/health HTTP/1.1" 200
+2026-12-07 10:41:54,467 [INFO] uvicorn.access: 127.0.0.1:50269 - "GET /api/health HTTP/1.1" 200
+2026-12-07 10:41:54,484 [INFO] uvicorn.access: 127.0.0.1:49902 - "GET /api/products HTTP/1.1" 200
+2026-12-07 10:43:14,489 [INFO] uvicorn.access: 127.0.0.1:59610 - "GET /about HTTP/1.1" 200
+2026-12-07 10:43:14,670 [INFO] uvicorn.access: 127.0.0.1:59610 - "GET /api/health HTTP/1.1" 200
+2026-12-07 11:05:55,603 [INFO] reviewlens.runner: Starting ReviewLens permanent server on port(s): 8000, 5173
+2026-12-07 11:05:55,651 [INFO] uvicorn.error: Started server process [1352]
+2026-12-07 11:05:55,651 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-07 11:05:55,651 [INFO] uvicorn.error: Started server process [1352]
+2026-12-07 11:05:55,651 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-07 11:05:55,659 [INFO] uvicorn.error: Application startup complete.
+2026-12-07 11:05:55,659 [INFO] uvicorn.error: Application startup complete.
+2026-12-07 11:05:55,659 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-07 11:05:55,659 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-10 20:23:13,051 [INFO] reviewlens.runner: Starting ReviewLens permanent server on port(s): 8000, 5173
+2026-12-10 20:23:13,169 [INFO] uvicorn.error: Started server process [12480]
+2026-12-10 20:23:13,169 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-10 20:23:13,169 [INFO] uvicorn.error: Started server process [12480]
+2026-12-10 20:23:13,169 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-10 20:23:13,176 [INFO] uvicorn.error: Application startup complete.
+2026-12-10 20:23:13,176 [INFO] uvicorn.error: Application startup complete.
+2026-12-10 20:23:13,176 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-10 20:23:13,176 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-10 21:04:40,132 [INFO] reviewlens.runner: Starting ReviewLens permanent server on port(s): 8000, 5173
+2026-12-10 21:04:40,278 [INFO] uvicorn.error: Started server process [20340]
+2026-12-10 21:04:40,286 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-10 21:04:40,286 [INFO] uvicorn.error: Started server process [20340]
+2026-12-10 21:04:40,286 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-10 21:04:40,324 [INFO] uvicorn.error: Application startup complete.
+2026-12-10 21:04:40,324 [INFO] uvicorn.error: Application startup complete.
+2026-12-10 21:04:40,324 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-10 21:04:40,335 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-15 13:45:57,499 [INFO] reviewlens.runner: Starting ReviewLens permanent server on port(s): 8000, 5173
+2026-12-15 13:45:57,817 [INFO] uvicorn.error: Started server process [25752]
+2026-12-15 13:45:57,817 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-15 13:45:57,817 [INFO] uvicorn.error: Started server process [25752]
+2026-12-15 13:45:57,817 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-15 13:45:57,834 [INFO] uvicorn.error: Application startup complete.
+2026-12-15 13:45:57,834 [INFO] uvicorn.error: Application startup complete.
+2026-12-15 13:45:57,846 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-15 13:45:57,846 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-15 13:45:58,811 [INFO] uvicorn.access: 127.0.0.1:60977 - "GET /api/health HTTP/1.1" 200
+2026-12-15 13:45:58,945 [INFO] uvicorn.access: 127.0.0.1:62243 - "GET / HTTP/1.1" 200
+2026-12-15 13:45:58,958 [INFO] uvicorn.access: 127.0.0.1:62243 - "GET /assets/index-CcpZTqCH.js HTTP/1.1" 200
+2026-12-15 13:45:58,958 [INFO] uvicorn.access: 127.0.0.1:55162 - "GET /assets/index-DqdSrU3u.css HTTP/1.1" 200
+2026-12-15 13:45:59,053 [INFO] uvicorn.access: 127.0.0.1:62243 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-15 13:45:59,053 [INFO] uvicorn.access: 127.0.0.1:50002 - "GET /api/health HTTP/1.1" 200
+2026-12-15 13:45:59,067 [INFO] uvicorn.access: 127.0.0.1:55162 - "GET /api/products HTTP/1.1" 200
+2026-12-15 13:46:15,653 [INFO] uvicorn.access: 127.0.0.1:53484 - "GET /api/products HTTP/1.1" 200
+2026-12-15 13:46:15,733 [INFO] uvicorn.access: 127.0.0.1:53484 - "GET /api/products/1/analysis/status HTTP/1.1" 200
+2026-12-15 13:46:18,089 [INFO] uvicorn.access: 127.0.0.1:53484 - "GET /api/products HTTP/1.1" 200
+2026-12-15 13:46:18,248 [INFO] uvicorn.access: 127.0.0.1:53484 - "GET /api/compare?product_ids=1,2,3 HTTP/1.1" 200
+2026-12-15 13:46:20,153 [INFO] uvicorn.access: 127.0.0.1:53484 - "GET /api/evaluation/report HTTP/1.1" 200
+2026-12-15 13:46:26,688 [INFO] uvicorn.access: 127.0.0.1:50657 - "GET /api/products HTTP/1.1" 200
+2026-12-15 18:11:27,477 [INFO] reviewlens.runner: Starting ReviewLens permanent server on port(s): 8000, 5173
+2026-12-15 18:11:27,564 [INFO] uvicorn.error: Started server process [24512]
+2026-12-15 18:11:27,564 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-15 18:11:27,564 [INFO] uvicorn.error: Started server process [24512]
+2026-12-15 18:11:27,564 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-15 18:11:27,567 [INFO] uvicorn.error: Application startup complete.
+2026-12-15 18:11:27,567 [INFO] uvicorn.error: Application startup complete.
+2026-12-15 18:11:27,570 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-15 18:11:27,570 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-15 18:22:23,547 [INFO] uvicorn.access: 127.0.0.1:62360 - "GET /api/health HTTP/1.1" 200
+2026-12-15 19:22:57,162 [INFO] reviewlens.runner: Starting ReviewLens permanent server on port(s): 8000, 5173
+2026-12-15 19:22:57,232 [INFO] uvicorn.error: Started server process [25264]
+2026-12-15 19:22:57,232 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-15 19:22:57,232 [INFO] uvicorn.error: Started server process [25264]
+2026-12-15 19:22:57,232 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-15 19:22:57,242 [INFO] uvicorn.error: Application startup complete.
+2026-12-15 19:22:57,242 [INFO] uvicorn.error: Application startup complete.
+2026-12-15 19:22:57,242 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-15 19:22:57,242 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-15 19:22:58,703 [INFO] uvicorn.access: 127.0.0.1:50023 - "GET /api/health HTTP/1.1" 200
+2026-12-15 19:22:58,901 [INFO] uvicorn.access: 127.0.0.1:58918 - "GET /api/health HTTP/1.1" 200
+2026-12-15 19:22:58,916 [INFO] uvicorn.access: 127.0.0.1:50933 - "GET /api/products HTTP/1.1" 200
+2026-12-15 19:25:00,204 [INFO] uvicorn.access: 127.0.0.1:54791 - "GET / HTTP/1.1" 200
+2026-12-15 19:25:00,240 [INFO] uvicorn.access: 127.0.0.1:54792 - "GET / HTTP/1.1" 200
+2026-12-15 19:26:59,901 [INFO] uvicorn.access: 127.0.0.1:51413 - "GET /api/health HTTP/1.1" 200
+2026-12-15 19:27:00,164 [INFO] uvicorn.access: 127.0.0.1:49671 - "GET /api/health HTTP/1.1" 200
+2026-12-15 19:27:00,174 [INFO] uvicorn.access: 127.0.0.1:63309 - "GET /api/products HTTP/1.1" 200
+2026-12-15 19:27:44,220 [INFO] uvicorn.access: 127.0.0.1:52455 - "GET /api/health HTTP/1.1" 200
+2026-12-15 19:27:44,401 [INFO] uvicorn.access: 127.0.0.1:54361 - "GET /api/health HTTP/1.1" 200
+2026-12-15 19:27:44,415 [INFO] uvicorn.access: 127.0.0.1:56924 - "GET /api/products HTTP/1.1" 200
+2026-12-15 19:27:46,305 [INFO] uvicorn.access: 127.0.0.1:56924 - "GET / HTTP/1.1" 200
+2026-12-15 19:27:46,319 [INFO] uvicorn.access: 127.0.0.1:54361 - "GET /assets/index-DqdSrU3u.css HTTP/1.1" 200
+2026-12-15 19:27:46,319 [INFO] uvicorn.access: 127.0.0.1:56924 - "GET /assets/index-IC4jcp-6.js HTTP/1.1" 200
+2026-12-15 19:27:46,369 [INFO] uvicorn.access: 127.0.0.1:52209 - "GET /api/health HTTP/1.1" 200
+2026-12-15 19:27:46,372 [INFO] uvicorn.access: 127.0.0.1:56924 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-15 19:27:46,376 [INFO] uvicorn.access: 127.0.0.1:54361 - "GET /api/products HTTP/1.1" 200
+2026-12-15 19:27:47,969 [INFO] uvicorn.access: 127.0.0.1:54361 - "GET / HTTP/1.1" 200
+2026-12-15 19:27:48,012 [INFO] uvicorn.access: 127.0.0.1:56924 - "GET /assets/index-DqdSrU3u.css HTTP/1.1" 200
+2026-12-15 19:27:48,023 [INFO] uvicorn.access: 127.0.0.1:54361 - "GET /assets/index-IC4jcp-6.js HTTP/1.1" 200
+2026-12-15 19:27:48,102 [INFO] uvicorn.access: 127.0.0.1:52209 - "GET /api/health HTTP/1.1" 200
+2026-12-15 19:27:48,108 [INFO] uvicorn.access: 127.0.0.1:54361 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-15 19:27:48,119 [INFO] uvicorn.access: 127.0.0.1:56924 - "GET /api/products HTTP/1.1" 200
+2026-12-15 19:27:52,060 [INFO] uvicorn.access: 127.0.0.1:54361 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-15 19:27:52,073 [INFO] uvicorn.access: 127.0.0.1:56924 - "GET /api/products HTTP/1.1" 200
+2026-12-15 19:27:52,183 [INFO] uvicorn.access: 127.0.0.1:56924 - "GET /api/compare?product_ids=1,2,3 HTTP/1.1" 200
+2026-12-15 19:27:53,120 [INFO] uvicorn.access: 127.0.0.1:54361 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-15 19:27:53,128 [INFO] uvicorn.access: 127.0.0.1:56924 - "GET /api/products HTTP/1.1" 200
+2026-12-15 19:27:53,188 [INFO] uvicorn.access: 127.0.0.1:56924 - "GET /api/products/1/analysis/status HTTP/1.1" 200
+2026-12-15 19:27:54,573 [INFO] uvicorn.access: 127.0.0.1:54361 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-15 19:27:54,583 [INFO] uvicorn.access: 127.0.0.1:56924 - "GET /api/products HTTP/1.1" 200
+2026-12-15 19:27:54,678 [INFO] uvicorn.access: 127.0.0.1:54361 - "GET /api/compare?product_ids=1,2,3 HTTP/1.1" 200
+2026-12-15 20:57:12,523 [INFO] reviewlens.runner: Starting ReviewLens permanent server on port(s): 8000, 5173
+2026-12-15 20:57:12,591 [INFO] uvicorn.error: Started server process [10324]
+2026-12-15 20:57:12,591 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-15 20:57:12,591 [INFO] uvicorn.error: Started server process [10324]
+2026-12-15 20:57:12,591 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-15 20:57:12,597 [INFO] uvicorn.error: Application startup complete.
+2026-12-15 20:57:12,597 [INFO] uvicorn.error: Application startup complete.
+2026-12-15 20:57:12,597 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-15 20:57:12,597 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-15 21:29:13,403 [INFO] aspectiq.runner: Starting ReviewLens permanent server on port(s): 8000, 5173
+2026-12-15 21:29:13,420 [INFO] uvicorn.error: Started server process [12144]
+2026-12-15 21:29:13,420 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-15 21:29:13,420 [INFO] uvicorn.error: Started server process [12144]
+2026-12-15 21:29:13,420 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-15 21:29:13,437 [INFO] uvicorn.error: Application startup complete.
+2026-12-15 21:29:13,437 [INFO] uvicorn.error: Application startup complete.
+2026-12-15 21:29:13,437 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-15 21:29:13,437 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-15 21:29:15,069 [INFO] uvicorn.access: 127.0.0.1:64990 - "GET /api/health HTTP/1.1" 200
+2026-12-15 21:29:15,122 [INFO] uvicorn.access: 127.0.0.1:64991 - "GET /api/health HTTP/1.1" 200
+2026-12-15 21:32:07,372 [INFO] aspectiq.runner: Starting ReviewLens permanent server on port(s): 8000, 5173
+2026-12-15 21:32:07,395 [INFO] uvicorn.error: Started server process [26828]
+2026-12-15 21:32:07,395 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-15 21:32:07,395 [INFO] uvicorn.error: Started server process [26828]
+2026-12-15 21:32:07,395 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-15 21:32:07,397 [INFO] uvicorn.error: Application startup complete.
+2026-12-15 21:32:07,397 [INFO] uvicorn.error: Application startup complete.
+2026-12-15 21:32:07,397 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-15 21:32:07,397 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-15 21:32:07,448 [INFO] uvicorn.access: 127.0.0.1:65046 - "GET /api/health HTTP/1.1" 200
+2026-12-15 21:32:07,448 [INFO] uvicorn.access: 127.0.0.1:65047 - "GET /api/health HTTP/1.1" 200
+2026-12-15 21:32:07,474 [INFO] uvicorn.access: 127.0.0.1:65048 - "GET /api/health HTTP/1.1" 200
+2026-12-15 21:32:07,775 [INFO] uvicorn.access: 127.0.0.1:62716 - "GET / HTTP/1.1" 200
+2026-12-15 21:32:07,798 [INFO] uvicorn.access: 127.0.0.1:62716 - "GET / HTTP/1.1" 200
+2026-12-15 21:32:07,870 [INFO] uvicorn.access: 127.0.0.1:62717 - "GET /api/health HTTP/1.1" 200
+2026-12-15 21:32:07,872 [INFO] uvicorn.access: 127.0.0.1:58682 - "GET /assets/index-DqdSrU3u.css HTTP/1.1" 304
+2026-12-15 21:32:07,874 [INFO] uvicorn.access: 127.0.0.1:62716 - "GET /assets/index-IC4jcp-6.js HTTP/1.1" 304
+2026-12-15 21:32:07,942 [INFO] uvicorn.access: 127.0.0.1:62716 - "GET / HTTP/1.1" 200
+2026-12-15 21:32:08,187 [INFO] uvicorn.access: 127.0.0.1:62716 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-15 21:32:08,209 [INFO] uvicorn.access: 127.0.0.1:62716 - "GET / HTTP/1.1" 200
+2026-12-15 21:32:08,213 [INFO] uvicorn.access: 127.0.0.1:58682 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-15 21:32:08,278 [INFO] uvicorn.access: 127.0.0.1:62716 - "GET /api/health HTTP/1.1" 200
+2026-12-15 21:32:08,301 [INFO] uvicorn.access: 127.0.0.1:58682 - "GET /api/products HTTP/1.1" 200
+2026-12-15 21:32:08,312 [INFO] uvicorn.access: 127.0.0.1:62716 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-15 21:32:08,323 [INFO] uvicorn.access: 127.0.0.1:62716 - "GET /api/health HTTP/1.1" 200
+2026-12-15 21:32:08,325 [INFO] uvicorn.access: 127.0.0.1:58682 - "GET /api/products HTTP/1.1" 200
+2026-12-15 21:32:08,328 [INFO] uvicorn.access: 127.0.0.1:62716 - "GET /api/health HTTP/1.1" 200
+2026-12-15 21:32:08,345 [INFO] uvicorn.access: 127.0.0.1:58682 - "GET /api/products HTTP/1.1" 200
+2026-12-15 21:32:08,365 [INFO] uvicorn.access: 127.0.0.1:50460 - "GET /api/health HTTP/1.1" 200
+2026-12-15 21:32:08,370 [INFO] uvicorn.access: 127.0.0.1:58682 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-15 21:32:08,380 [INFO] uvicorn.access: 127.0.0.1:62716 - "GET /api/products HTTP/1.1" 200
+2026-12-15 21:32:08,565 [INFO] uvicorn.access: 127.0.0.1:50461 - "GET /api/health HTTP/1.1" 200
+2026-12-15 21:32:08,742 [INFO] uvicorn.access: 127.0.0.1:62716 - "GET / HTTP/1.1" 200
+2026-12-15 21:32:08,852 [INFO] uvicorn.access: 127.0.0.1:50460 - "GET /api/health HTTP/1.1" 200
+2026-12-15 21:32:08,856 [INFO] uvicorn.access: 127.0.0.1:62716 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-15 21:32:08,863 [INFO] uvicorn.access: 127.0.0.1:58682 - "GET /api/products HTTP/1.1" 200
+2026-12-15 21:32:09,165 [INFO] aspectiq.runner: Port 8000 is already in use; skipping bind.
+2026-12-15 21:32:09,178 [INFO] aspectiq.runner: Port 5173 is already in use; skipping bind.
+2026-12-15 21:32:09,178 [INFO] aspectiq.runner: ReviewLens ports are already active. Exiting duplicate runner.
+2026-12-15 22:02:15,597 [INFO] uvicorn.access: 127.0.0.1:55868 - "GET /api/health HTTP/1.1" 200
+2026-12-15 22:02:17,372 [INFO] aspectiq.runner: Port 8000 is already in use; skipping bind.
+2026-12-15 22:02:17,374 [INFO] aspectiq.runner: Port 5173 is already in use; skipping bind.
+2026-12-15 22:02:17,374 [INFO] aspectiq.runner: ReviewLens ports are already active. Exiting duplicate runner.
+2026-12-15 22:02:42,289 [INFO] uvicorn.access: 127.0.0.1:55893 - "GET /api/health HTTP/1.1" 200
+2026-12-15 22:02:42,434 [INFO] uvicorn.access: 127.0.0.1:53637 - "GET / HTTP/1.1" 200
+2026-12-15 22:02:42,466 [INFO] uvicorn.access: 127.0.0.1:53637 - "GET /assets/index-IC4jcp-6.js HTTP/1.1" 304
+2026-12-15 22:02:42,467 [INFO] uvicorn.access: 127.0.0.1:62050 - "GET /assets/index-DqdSrU3u.css HTTP/1.1" 304
+2026-12-15 22:02:42,538 [INFO] uvicorn.access: 127.0.0.1:62586 - "GET /api/health HTTP/1.1" 200
+2026-12-15 22:02:42,538 [INFO] uvicorn.access: 127.0.0.1:62050 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-15 22:02:42,550 [INFO] uvicorn.access: 127.0.0.1:53637 - "GET /api/products HTTP/1.1" 200
+2026-12-15 22:23:47,005 [INFO] uvicorn.access: 127.0.0.1:59667 - "GET /api/health HTTP/1.1" 200
+2026-12-15 22:23:47,140 [INFO] uvicorn.access: 127.0.0.1:58942 - "GET / HTTP/1.1" 200
+2026-12-15 22:23:47,229 [INFO] uvicorn.access: 127.0.0.1:58942 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-15 22:23:47,231 [INFO] uvicorn.access: 127.0.0.1:64809 - "GET /api/health HTTP/1.1" 200
+2026-12-15 22:23:47,240 [INFO] uvicorn.access: 127.0.0.1:53346 - "GET /api/products HTTP/1.1" 200
+2026-12-15 22:23:54,613 [INFO] uvicorn.access: 127.0.0.1:49235 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-15 22:23:54,623 [INFO] uvicorn.access: 127.0.0.1:61928 - "GET /api/products HTTP/1.1" 200
+2026-12-15 22:23:54,692 [INFO] uvicorn.access: 127.0.0.1:61928 - "GET /api/products/1/analysis/status HTTP/1.1" 200
+2026-12-15 22:24:00,236 [INFO] uvicorn.access: 127.0.0.1:58702 - "GET /api/products/4/analysis/status HTTP/1.1" 200
+2026-12-15 23:48:19,758 [INFO] uvicorn.access: 127.0.0.1:51051 - "GET /api/health HTTP/1.1" 200
+2026-12-15 23:48:19,926 [INFO] uvicorn.access: 127.0.0.1:53101 - "GET / HTTP/1.1" 200
+2026-12-15 23:48:19,976 [INFO] uvicorn.access: 127.0.0.1:49671 - "GET /assets/index-DqdSrU3u.css HTTP/1.1" 304
+2026-12-15 23:48:19,976 [INFO] uvicorn.access: 127.0.0.1:53101 - "GET /assets/index-IC4jcp-6.js HTTP/1.1" 304
+2026-12-15 23:48:20,085 [INFO] uvicorn.access: 127.0.0.1:58767 - "GET /api/health HTTP/1.1" 200
+2026-12-15 23:48:20,088 [INFO] uvicorn.access: 127.0.0.1:53101 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-15 23:48:20,088 [INFO] uvicorn.access: 127.0.0.1:49671 - "GET /api/products HTTP/1.1" 200
+2026-12-15 23:48:22,606 [INFO] uvicorn.access: 127.0.0.1:49671 - "GET / HTTP/1.1" 200
+2026-12-15 23:48:22,625 [INFO] uvicorn.access: 127.0.0.1:49671 - "GET /assets/index-IC4jcp-6.js HTTP/1.1" 200
+2026-12-15 23:48:22,627 [INFO] uvicorn.access: 127.0.0.1:53101 - "GET /assets/index-DqdSrU3u.css HTTP/1.1" 200
+2026-12-15 23:48:22,678 [INFO] uvicorn.access: 127.0.0.1:58767 - "GET /api/health HTTP/1.1" 200
+2026-12-15 23:48:22,689 [INFO] uvicorn.access: 127.0.0.1:49671 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-15 23:48:22,709 [INFO] uvicorn.access: 127.0.0.1:53101 - "GET /api/products HTTP/1.1" 200
+2026-12-16 12:52:50,839 [INFO] aspectiq.runner: Starting ReviewLens permanent server on port(s): 8000, 5173
+2026-12-16 12:52:50,962 [INFO] uvicorn.error: Started server process [24912]
+2026-12-16 12:52:50,962 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-16 12:52:50,962 [INFO] uvicorn.error: Started server process [24912]
+2026-12-16 12:52:50,962 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-16 12:52:50,962 [INFO] uvicorn.error: Application startup complete.
+2026-12-16 12:52:50,962 [INFO] uvicorn.error: Application startup complete.
+2026-12-16 12:52:50,974 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-16 12:52:50,974 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-16 14:25:33,114 [INFO] aspectiq.runner: Starting ReviewLens permanent server on port(s): 8000, 5173
+2026-12-16 14:25:33,229 [INFO] uvicorn.error: Started server process [1840]
+2026-12-16 14:25:33,229 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-16 14:25:33,229 [INFO] uvicorn.error: Started server process [1840]
+2026-12-16 14:25:33,229 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-16 14:25:33,254 [INFO] uvicorn.error: Application startup complete.
+2026-12-16 14:25:33,254 [INFO] uvicorn.error: Application startup complete.
+2026-12-16 14:25:33,254 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-16 14:25:33,254 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-16 20:00:17,228 [INFO] aspectiq.runner: Starting ReviewLens permanent server on port(s): 8000, 5173
+2026-12-16 20:00:17,308 [INFO] uvicorn.error: Started server process [14408]
+2026-12-16 20:00:17,308 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-16 20:00:17,308 [INFO] uvicorn.error: Started server process [14408]
+2026-12-16 20:00:17,308 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-16 20:00:17,327 [INFO] uvicorn.error: Application startup complete.
+2026-12-16 20:00:17,327 [INFO] uvicorn.error: Application startup complete.
+2026-12-16 20:00:17,327 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-16 20:00:17,327 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-16 20:00:17,752 [INFO] uvicorn.access: 127.0.0.1:65156 - "GET /api/health HTTP/1.1" 200
+2026-12-16 20:00:18,287 [INFO] uvicorn.access: 127.0.0.1:52020 - "GET / HTTP/1.1" 200
+2026-12-16 20:00:18,314 [INFO] uvicorn.access: 127.0.0.1:52020 - "GET /assets/index-DqdSrU3u.css HTTP/1.1" 304
+2026-12-16 20:00:18,315 [INFO] uvicorn.access: 127.0.0.1:51307 - "GET /assets/index-IC4jcp-6.js HTTP/1.1" 304
+2026-12-16 20:00:18,409 [INFO] uvicorn.access: 127.0.0.1:51307 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:00:18,446 [INFO] uvicorn.access: 127.0.0.1:64084 - "GET /api/health HTTP/1.1" 200
+2026-12-16 20:00:18,490 [INFO] uvicorn.access: 127.0.0.1:52020 - "GET /api/products HTTP/1.1" 200
+2026-12-16 20:01:02,469 [INFO] aspectiq.runner: Port 8000 is already in use; skipping bind.
+2026-12-16 20:01:02,469 [INFO] aspectiq.runner: Port 5173 is already in use; skipping bind.
+2026-12-16 20:01:02,469 [INFO] aspectiq.runner: ReviewLens ports are already active. Exiting duplicate runner.
+2026-12-16 20:01:04,922 [INFO] uvicorn.access: 127.0.0.1:49685 - "GET /api/health HTTP/1.1" 200
+2026-12-16 20:02:27,096 [INFO] uvicorn.access: 127.0.0.1:49402 - "GET /api/health HTTP/1.1" 200
+2026-12-16 20:02:27,228 [INFO] uvicorn.access: 127.0.0.1:64404 - "GET / HTTP/1.1" 200
+2026-12-16 20:02:27,317 [INFO] uvicorn.access: 127.0.0.1:59920 - "GET /api/health HTTP/1.1" 200
+2026-12-16 20:02:27,319 [INFO] uvicorn.access: 127.0.0.1:64404 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:02:27,327 [INFO] uvicorn.access: 127.0.0.1:63042 - "GET /api/products HTTP/1.1" 200
+2026-12-16 20:03:47,598 [INFO] uvicorn.access: 127.0.0.1:62545 - "GET /api/health HTTP/1.1" 200
+2026-12-16 20:03:47,727 [INFO] uvicorn.access: 127.0.0.1:60343 - "GET / HTTP/1.1" 200
+2026-12-16 20:03:47,815 [INFO] uvicorn.access: 127.0.0.1:60343 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:03:47,817 [INFO] uvicorn.access: 127.0.0.1:55539 - "GET /api/health HTTP/1.1" 200
+2026-12-16 20:03:47,827 [INFO] uvicorn.access: 127.0.0.1:57096 - "GET /api/products HTTP/1.1" 200
+2026-12-16 20:06:08,853 [INFO] uvicorn.access: 127.0.0.1:63901 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:06:08,870 [INFO] uvicorn.access: 127.0.0.1:53630 - "GET /api/products HTTP/1.1" 200
+2026-12-16 20:06:08,937 [INFO] uvicorn.access: 127.0.0.1:53630 - "GET /api/products/1/analysis/status HTTP/1.1" 200
+2026-12-16 20:07:00,486 [INFO] uvicorn.access: 127.0.0.1:53441 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:07:00,497 [INFO] uvicorn.access: 127.0.0.1:57934 - "GET /api/products HTTP/1.1" 200
+2026-12-16 20:07:00,685 [INFO] uvicorn.access: 127.0.0.1:57934 - "GET /api/compare?product_ids=1,2,3 HTTP/1.1" 200
+2026-12-16 20:07:01,691 [INFO] uvicorn.access: 127.0.0.1:53441 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:07:01,693 [INFO] uvicorn.access: 127.0.0.1:57934 - "GET /api/evaluation/report HTTP/1.1" 200
+2026-12-16 20:07:20,124 [INFO] aspectiq.runner: Starting AspectIQ permanent server on port(s): 8000, 5173
+2026-12-16 20:07:20,230 [INFO] uvicorn.error: Started server process [14200]
+2026-12-16 20:07:20,230 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-16 20:07:20,231 [INFO] uvicorn.error: Started server process [14200]
+2026-12-16 20:07:20,231 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-16 20:07:20,247 [INFO] uvicorn.error: Application startup complete.
+2026-12-16 20:07:20,247 [INFO] uvicorn.error: Application startup complete.
+2026-12-16 20:07:20,248 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-16 20:07:20,248 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-16 20:07:20,679 [INFO] uvicorn.access: 127.0.0.1:53448 - "GET /api/health HTTP/1.1" 200
+2026-12-16 20:07:20,757 [INFO] uvicorn.access: 127.0.0.1:53449 - "GET /api/health HTTP/1.1" 200
+2026-12-16 20:09:16,253 [INFO] aspectiq.runner: Starting AspectIQ permanent server on port(s): 8000, 5173
+2026-12-16 20:09:16,355 [INFO] uvicorn.error: Started server process [4416]
+2026-12-16 20:09:16,355 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-16 20:09:16,356 [INFO] uvicorn.error: Started server process [4416]
+2026-12-16 20:09:16,356 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-16 20:09:16,372 [INFO] uvicorn.error: Application startup complete.
+2026-12-16 20:09:16,372 [INFO] uvicorn.error: Application startup complete.
+2026-12-16 20:09:16,372 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-16 20:09:16,372 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-16 20:09:16,687 [INFO] uvicorn.access: 127.0.0.1:49671 - "GET /api/products HTTP/1.1" 200
+2026-12-16 20:09:16,731 [INFO] uvicorn.access: 127.0.0.1:51887 - "GET /api/health HTTP/1.1" 200
+2026-12-16 20:09:16,788 [INFO] uvicorn.access: 127.0.0.1:51887 - "GET /api/health HTTP/1.1" 200
+2026-12-16 20:09:16,911 [INFO] uvicorn.access: 127.0.0.1:49671 - "GET /api/compare?product_ids=1,2,3 HTTP/1.1" 200
+2026-12-16 20:09:16,983 [INFO] uvicorn.access: 127.0.0.1:51091 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:09:17,012 [INFO] uvicorn.access: 127.0.0.1:51889 - "GET / HTTP/1.1" 200
+2026-12-16 20:09:17,297 [INFO] uvicorn.access: 127.0.0.1:51091 - "GET / HTTP/1.1" 200
+2026-12-16 20:09:17,378 [INFO] uvicorn.access: 127.0.0.1:53437 - "GET /api/health HTTP/1.1" 200
+2026-12-16 20:09:17,380 [INFO] uvicorn.access: 127.0.0.1:51091 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:09:17,404 [INFO] uvicorn.access: 127.0.0.1:49671 - "GET /api/products HTTP/1.1" 200
+2026-12-16 20:09:29,628 [INFO] uvicorn.access: 127.0.0.1:65026 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:09:29,647 [INFO] uvicorn.access: 127.0.0.1:59310 - "GET /api/products HTTP/1.1" 200
+2026-12-16 20:09:29,710 [INFO] uvicorn.access: 127.0.0.1:59310 - "GET /api/products/1/analysis/status HTTP/1.1" 200
+2026-12-16 20:09:30,788 [INFO] uvicorn.access: 127.0.0.1:65026 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:09:30,807 [INFO] uvicorn.access: 127.0.0.1:59310 - "GET /api/products HTTP/1.1" 200
+2026-12-16 20:11:32,195 [INFO] uvicorn.access: 127.0.0.1:64036 - "POST /api/products HTTP/1.1" 201
+2026-12-16 20:11:37,017 [INFO] uvicorn.access: 127.0.0.1:58853 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:11:37,034 [INFO] uvicorn.access: 127.0.0.1:64036 - "GET /api/products HTTP/1.1" 200
+2026-12-16 20:11:37,053 [INFO] uvicorn.access: 127.0.0.1:64036 - "GET /api/products/5/analysis/status HTTP/1.1" 200
+2026-12-16 20:11:45,257 [INFO] uvicorn.access: 127.0.0.1:62911 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:11:45,278 [INFO] uvicorn.access: 127.0.0.1:49675 - "GET /api/products HTTP/1.1" 200
+2026-12-16 20:12:31,091 [INFO] uvicorn.access: 127.0.0.1:55347 - "GET /api/evaluation/report HTTP/1.1" 200
+2026-12-16 20:12:31,114 [INFO] uvicorn.access: 127.0.0.1:55347 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:12:32,185 [INFO] uvicorn.access: 127.0.0.1:55347 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:12:36,627 [INFO] uvicorn.access: 127.0.0.1:57490 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:12:36,643 [INFO] uvicorn.access: 127.0.0.1:55347 - "GET /api/products HTTP/1.1" 200
+2026-12-16 20:12:36,767 [INFO] uvicorn.access: 127.0.0.1:55347 - "GET /api/compare?product_ids=1,2,3 HTTP/1.1" 200
+2026-12-16 20:12:40,527 [INFO] uvicorn.access: 127.0.0.1:55347 - "GET /api/compare?product_ids=1,2,3,4 HTTP/1.1" 200
+2026-12-16 20:12:41,313 [INFO] uvicorn.access: 127.0.0.1:55347 - "GET /api/compare?product_ids=1,2,3 HTTP/1.1" 200
+2026-12-16 20:12:42,320 [INFO] uvicorn.access: 127.0.0.1:55347 - "GET /api/compare?product_ids=1,2 HTTP/1.1" 200
+2026-12-16 20:12:47,134 [INFO] uvicorn.access: 127.0.0.1:55347 - "GET /api/compare?product_ids=1,4 HTTP/1.1" 200
+2026-12-16 20:12:56,889 [INFO] uvicorn.access: 127.0.0.1:50328 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:12:56,901 [INFO] uvicorn.access: 127.0.0.1:65367 - "GET /api/products HTTP/1.1" 200
+2026-12-16 20:12:58,007 [INFO] uvicorn.access: 127.0.0.1:50328 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:12:58,027 [INFO] uvicorn.access: 127.0.0.1:65367 - "GET /api/products HTTP/1.1" 200
+2026-12-16 20:12:58,049 [INFO] uvicorn.access: 127.0.0.1:65367 - "GET /api/products/1/analysis/status HTTP/1.1" 200
+2026-12-16 20:13:01,107 [INFO] uvicorn.access: 127.0.0.1:50328 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:13:01,131 [INFO] uvicorn.access: 127.0.0.1:65367 - "GET /api/products HTTP/1.1" 200
+2026-12-16 20:14:36,359 [INFO] uvicorn.access: 127.0.0.1:60918 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:14:36,371 [INFO] uvicorn.access: 127.0.0.1:59439 - "GET /api/products HTTP/1.1" 200
+2026-12-16 20:14:36,394 [INFO] uvicorn.access: 127.0.0.1:59439 - "GET /api/products/1/analysis/status HTTP/1.1" 200
+2026-12-16 20:14:50,499 [INFO] uvicorn.access: 127.0.0.1:51313 - "POST /api/products/1/image-review HTTP/1.1" 201
+2026-12-16 20:15:02,581 [INFO] uvicorn.access: 127.0.0.1:58060 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:15:02,618 [INFO] uvicorn.access: 127.0.0.1:64437 - "GET /api/products/1/insights HTTP/1.1" 200
+2026-12-16 20:15:17,969 [INFO] uvicorn.access: 127.0.0.1:58033 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:15:17,988 [INFO] uvicorn.access: 127.0.0.1:58662 - "GET /api/products HTTP/1.1" 200
+2026-12-16 20:15:18,119 [INFO] uvicorn.access: 127.0.0.1:58662 - "GET /api/compare?product_ids=1,2,3 HTTP/1.1" 200
+2026-12-16 20:15:20,349 [INFO] uvicorn.access: 127.0.0.1:58662 - "GET /api/compare?product_ids=2,3 HTTP/1.1" 200
+2026-12-16 20:15:26,263 [INFO] uvicorn.access: 127.0.0.1:59700 - "GET /api/compare?product_ids=4,5 HTTP/1.1" 200
+2026-12-16 20:15:28,717 [INFO] uvicorn.access: 127.0.0.1:59700 - "GET /api/compare?product_ids=4,5,3 HTTP/1.1" 200
+2026-12-16 20:15:43,953 [INFO] uvicorn.access: 127.0.0.1:64832 - "GET /api/evaluation/report HTTP/1.1" 200
+2026-12-16 20:15:43,967 [INFO] uvicorn.access: 127.0.0.1:60152 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:15:58,031 [INFO] uvicorn.access: 127.0.0.1:50294 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:16:05,810 [INFO] uvicorn.access: 127.0.0.1:52375 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:16:05,812 [INFO] uvicorn.access: 127.0.0.1:52309 - "GET /api/products HTTP/1.1" 200
+2026-12-16 20:16:13,032 [INFO] uvicorn.access: 127.0.0.1:60667 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 20:16:13,067 [INFO] uvicorn.access: 127.0.0.1:58746 - "GET /api/products/2/insights HTTP/1.1" 200
+2026-12-16 22:59:25,022 [INFO] uvicorn.access: 127.0.0.1:53071 - "GET /api/health HTTP/1.1" 200
+2026-12-16 22:59:25,157 [INFO] uvicorn.access: 127.0.0.1:51107 - "GET / HTTP/1.1" 200
+2026-12-16 22:59:25,223 [INFO] uvicorn.access: 127.0.0.1:51107 - "GET /assets/index-IC4jcp-6.js HTTP/1.1" 304
+2026-12-16 22:59:25,239 [INFO] uvicorn.access: 127.0.0.1:55766 - "GET /assets/index-DqdSrU3u.css HTTP/1.1" 304
+2026-12-16 22:59:25,313 [INFO] uvicorn.access: 127.0.0.1:61824 - "GET /api/health HTTP/1.1" 200
+2026-12-16 22:59:25,317 [INFO] uvicorn.access: 127.0.0.1:55766 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-16 22:59:25,329 [INFO] uvicorn.access: 127.0.0.1:51107 - "GET /api/products HTTP/1.1" 200
+2026-12-17 10:38:13,140 [INFO] aspectiq.runner: Starting AspectIQ permanent server on port(s): 8000, 5173
+2026-12-17 10:38:13,220 [INFO] uvicorn.error: Started server process [16284]
+2026-12-17 10:38:13,220 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-17 10:38:13,220 [INFO] uvicorn.error: Started server process [16284]
+2026-12-17 10:38:13,220 [INFO] uvicorn.error: Waiting for application startup.
+2026-12-17 10:38:13,240 [INFO] uvicorn.error: Application startup complete.
+2026-12-17 10:38:13,240 [INFO] uvicorn.error: Application startup complete.
+2026-12-17 10:38:13,240 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-17 10:38:13,240 [INFO] uvicorn.error: Uvicorn running on http://127.0.0.1:5173 (Press CTRL+C to quit)
+2026-12-17 10:38:13,328 [INFO] uvicorn.access: 127.0.0.1:55376 - "GET /api/health HTTP/1.1" 200
+2026-12-17 10:38:13,342 [INFO] uvicorn.access: 127.0.0.1:55376 - "GET /api/health HTTP/1.1" 200
+2026-12-17 10:38:14,165 [INFO] uvicorn.access: 127.0.0.1:64574 - "GET / HTTP/1.1" 200
+2026-12-17 10:38:14,220 [INFO] uvicorn.access: 127.0.0.1:64574 - "GET /assets/index-IC4jcp-6.js HTTP/1.1" 304
+2026-12-17 10:38:14,222 [INFO] uvicorn.access: 127.0.0.1:63618 - "GET /assets/index-DqdSrU3u.css HTTP/1.1" 304
+2026-12-17 10:38:14,297 [INFO] uvicorn.access: 127.0.0.1:63618 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-17 10:38:14,316 [INFO] uvicorn.access: 127.0.0.1:64115 - "GET /api/health HTTP/1.1" 200
+2026-12-17 10:38:15,348 [INFO] uvicorn.access: 127.0.0.1:64574 - "GET /api/products HTTP/1.1" 200
+2026-12-17 10:38:26,962 [INFO] aspectiq.runner: Port 8000 is already in use; skipping bind.
+2026-12-17 10:38:26,962 [INFO] aspectiq.runner: Port 5173 is already in use; skipping bind.
+2026-12-17 10:38:26,962 [INFO] aspectiq.runner: AspectIQ ports are already active. Exiting duplicate runner.
+2026-12-17 10:39:39,121 [INFO] uvicorn.access: 127.0.0.1:50129 - "GET /api/health HTTP/1.1" 200
+2026-12-17 10:39:39,359 [INFO] uvicorn.access: 127.0.0.1:51883 - "GET / HTTP/1.1" 200
+2026-12-17 10:39:39,529 [INFO] uvicorn.access: 127.0.0.1:51883 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-17 10:39:39,529 [INFO] uvicorn.access: 127.0.0.1:58978 - "GET /api/health HTTP/1.1" 200
+2026-12-17 10:39:39,552 [INFO] uvicorn.access: 127.0.0.1:56885 - "GET /api/products HTTP/1.1" 200
+2026-12-17 11:04:41,391 [INFO] uvicorn.access: 127.0.0.1:55974 - "GET /api/health HTTP/1.1" 200
+2026-12-17 11:04:41,526 [INFO] uvicorn.access: 127.0.0.1:62312 - "GET / HTTP/1.1" 200
+2026-12-17 11:04:41,623 [INFO] uvicorn.access: 127.0.0.1:62312 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-17 11:04:41,623 [INFO] uvicorn.access: 127.0.0.1:63326 - "GET /api/health HTTP/1.1" 200
+2026-12-17 11:04:41,637 [INFO] uvicorn.access: 127.0.0.1:55891 - "GET /api/products HTTP/1.1" 200
+2026-12-17 12:19:28,003 [INFO] uvicorn.access: 127.0.0.1:57589 - "GET /api/health HTTP/1.1" 200
+2026-12-17 12:19:28,132 [INFO] uvicorn.access: 127.0.0.1:65171 - "GET / HTTP/1.1" 200
+2026-12-17 12:19:28,243 [INFO] uvicorn.access: 127.0.0.1:50190 - "GET /api/health HTTP/1.1" 200
+2026-12-17 12:19:28,243 [INFO] uvicorn.access: 127.0.0.1:65171 - "GET /favicon.ico HTTP/1.1" 200
+2026-12-17 12:19:28,256 [INFO] uvicorn.access: 127.0.0.1:52242 - "GET /api/products HTTP/1.1" 200
